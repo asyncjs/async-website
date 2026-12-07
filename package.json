@@ -43,7 +43,7 @@
     "browser-sync": "^3.0.4",
     "chokidar-cli": "^3.0.0",
     "cpr": "^3.0.1",
-    "cssnano": "^10.0.0",
+    "cssnano": "^10.0.1",
     "esbuild": "^0.28.2",
     "graceful-fs": "^4.2.12",
     "isobject": "^4.1.1",
